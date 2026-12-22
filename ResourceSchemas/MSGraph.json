@@ -313727,6 +313727,9 @@
           "items": {
             "type": "object",
             "properties": {
+              "maxLifetime": {
+                "type": "string"
+              },
               "restrictForAppsCreatedAfterDateTime": {
                 "$ref": "#/$defs/nullableOfDateTimeOffset"
               },
